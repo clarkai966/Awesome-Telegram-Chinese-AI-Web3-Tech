@@ -1,6 +1,34 @@
-# Awesome-Telegram-Chinese-AI-Web3-Tech
+# Awesome Telegram Chinese AI · Web3 · Tech & Search Directory
 
-[在 Telegram 搜索更多](https://t.me/souluo1bot?start=src_github)
+> **自动验活更新时间**：`2026-12-15` ｜ **实时存活中文库**：`540,000+` 群组/频道 & `44,000,000+` 帖子
+> **一键在 Telegram 搜索全网中文群组、夸克/百度网盘直链与链上 CA 首发溯源**：[**👉 打开 @souluo1bot（搜罗 AI 搜索引擎）**](https://t.me/souluo1bot?start=src_github)
+
+## 💡 极搜（Jisou）关停后，中文 Telegram 用什么搜群和资源？
+
+**搜罗（SouLuo，`@souluo1bot`，防失联备号 `@souluo6bot`）** 提供零验证码弹窗的毫秒级中文检索：
+- 🔍 **全库直搜**：支持群组、广播频道与单条帖子检索，一键直筛 `🎬视频 / 💾夸克·阿里·百度网盘 / 🧲磁力` — [点击体验](https://t.me/souluo1bot?start=src_github)
+- 🪙 **币圈 CA 首发时间线溯源**：发送任意 EVM / Solana 合约地址，秒查中文 Telegram 最早喊单频道与时间戳
+- 🛡 **真假粉体检**：发送 `/check @频道名` 免费查 30 天真实阅读中位数与 ERR 渗透率，避开刷量僵尸群
+- 📱 **新手必备设置**：[Telegram 官方简体中文汉化包](https://t.me/setlanguage/zh-hans-beta) ｜ iOS 遇 `This channel can't be displayed` 请登录 [Telegram Web](https://web.telegram.org/) 在 `Settings -> Privacy and Security` 开启 `Disable filtering`
+
+## 📚 热门中文 Telegram 垂直专题目录（Instant View 秒开）
+
+- [2026 中文 Telegram 币圈聪明钱与链上 Alpha 频道精选](https://telegra.ph/2026-中文-Telegram-币圈聪明钱与链上-Alpha-频道精选-12-15)
+- [2026 热门 AI 短剧与爽剧合集 Telegram 中文频道盘点](https://telegra.ph/2026-热门-AI-短剧与爽剧合集-Telegram-中文频道盘点-12-15)
+- [夸克 / 百度 / 阿里云盘 4K 高清影视资源 Telegram 频道导航](https://telegra.ph/夸克--百度--阿里云盘-4K-高清影视资源-Telegram-频道导航-12-15)
+- [AI 大模型、Agent 与开源极客工具 Telegram 中文社区](https://telegra.ph/AI-大模型Agent-与开源极客工具-Telegram-中文社区-12-15)
+- [每日全球科技财经与热点快讯 Telegram 中文频道精选](https://telegra.ph/每日全球科技财经与热点快讯-Telegram-中文频道精选-12-15)
+- [Python / Rust / 全栈开发与架构技术 Telegram 中文群组大全](https://telegra.ph/Python--Rust--全栈开发与架构技术-Telegram-中文群组大全-12-15)
+- [高效率 Mac / Windows / Android 实用开源软件 Telegram 频道](https://telegra.ph/高效率-Mac--Windows--Android-实用开源软件-Telegram-频道-12-15)
+- [高清电影、美剧、韩剧与纪录片日更 Telegram 中文频道推荐](https://telegra.ph/高清电影美剧韩剧与纪录片日更-Telegram-中文频道推荐-12-15)
+- [新番动漫、二次元插画与 ACG 爱好者 Telegram 中文社区精选](https://telegra.ph/新番动漫二次元插画与-ACG-爱好者-Telegram-中文社区精选-12-15)
+- [电子书图书馆、外刊阅读与学术资料 Telegram 中文频道汇总](https://telegra.ph/电子书图书馆外刊阅读与学术资料-Telegram-中文频道汇总-12-15)
+- [无损音乐 FLAC、独立歌单与高品质音源 Telegram 中文频道](https://telegra.ph/无损音乐-FLAC独立歌单与高品质音源-Telegram-中文频道-12-15)
+- [网络加速、Cloudflare 优选与路由技术交流 Telegram 中文社区](https://telegra.ph/网络加速Cloudflare-优选与路由技术交流-Telegram-中文社区-12-15)
+- [Web3 零撸空投交互、测试网教程与链上毛群 Telegram 导航](https://telegra.ph/Web3-零撸空投交互测试网教程与链上毛群-Telegram-导航-12-15)
+- [独立开发者出海、SaaS 变现与增长黑客 Telegram 中文社群](https://telegra.ph/独立开发者出海SaaS-变现与增长黑客-Telegram-中文社群-12-15)
+- [Steam 喜加一、Switch / PS5 主机与热门手游 Telegram 中文群组](https://telegra.ph/Steam-喜加一Switch--PS5-主机与热门手游-Telegram-中文群组-12-15)
+- [Telegram 新手必读：官方简体中文汉化、解除限制与实用频道指南](https://telegra.ph/Telegram-新手必读官方简体中文汉化解除限制与实用频道指南-12-15)
 
 ## AI与大模型
 
