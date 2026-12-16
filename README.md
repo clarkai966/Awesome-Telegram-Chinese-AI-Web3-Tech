@@ -1,6 +1,6 @@
 # Awesome Telegram Chinese AI · Web3 · Tech & Search Directory
 
-> **自动验活更新时间**：`2026-12-16` ｜ **实时存活中文库**：`540,000+` 群组/频道 & `44,000,000+` 帖子
+> **每日自动验活更新时间**：`2026-12-16` ｜ **核心能力**：`零验证直搜` · `夸克/百度网盘原帖直筛` · `/check 频道假粉率体检` · `链上 CA 首发溯源`
 > **一键在 Telegram 搜索全网中文群组、夸克/百度网盘直链与链上 CA 首发溯源**：[**👉 打开 @souluo1bot（搜罗 AI 搜索引擎）**](https://t.me/souluo1bot?start=src_github)
 
 ## 💡 极搜（Jisou）关停后，中文 Telegram 用什么搜群和资源？
@@ -141,14 +141,14 @@
 
 - [东南亚大事件 @svip](https://t.me/uu88)
 - [柬埔寨｜华人头条](https://t.me/apt6869)
-- [东南亚大事件 @bg009 华人新闻](https://t.me/bg009)
+- [东南亚大事件 @bg009 华人新闻](https://t.me/dny_cgxs556)
 - [海外头条新闻](https://t.me/hwtt89)
 - [华人大事件](https://t.me/bg2222)
 - [东南亚大事件](https://t.me/svipai)
 - [东南亚闯荡记🪐](https://t.me/ac666)
 - [东南亚大事件 @dsj888](https://t.me/bx6699)
-- [东南亚大事件实时新闻【皇冠娱乐独家冠名】](https://t.me/zghjsj)
 - [全球华人大事件(百事帮)](https://t.me/hr99999)
+- [东南亚大事件实时新闻【皇冠娱乐独家冠名】](https://t.me/zghjsj)
 - [奇趣百科💥](https://t.me/qiqubaike)
 - [安危大事件‼️|东南亚头条NO.1](https://t.me/baoguangba88)
 - [东南亚快讯](https://t.me/dnyzb999)
