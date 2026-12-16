@@ -10,6 +10,7 @@
 - 🪙 **币圈 CA 首发时间线溯源**：发送任意 EVM / Solana 合约地址，秒查中文 Telegram 最早喊单频道与时间戳
 - 🛡 **真假粉体检**：发送 `/check @频道名` 免费查 30 天真实阅读中位数与 ERR 渗透率，避开刷量僵尸群
 - 📱 **新手必备设置**：[Telegram 官方简体中文汉化包](https://t.me/setlanguage/zh-hans-beta) ｜ iOS 遇 `This channel can't be displayed` 请登录 [Telegram Web](https://web.telegram.org/) 在 `Settings -> Privacy and Security` 开启 `Disable filtering`
+- 🧭 **Telegram 汉化与解锁实操频道**：[Telegram 简体中文语言包官方直装](https://t.me/zh_hans_pack_guide) ｜ [苹果 iOS 电报解除敏感内容限制教程](https://t.me/ios_sensitive_unlock) ｜ [This channel can't be displayed 解决方法](https://t.me/channel_display_solution) ｜ [Nicegram / Swiftgram 敏感频道解锁指南](https://t.me/nicegram_swiftgram_guide) ｜ [Mac / iPad 电报中文汉化与停用过滤设置](https://t.me/mac_telegram_cn) ｜ [电报新手必读：汉化·解锁限制·找群导航](https://t.me/tg_newbie_guide)
 
 ## 📚 热门中文 Telegram 垂直专题目录（Instant View 秒开）
 
@@ -49,7 +50,7 @@
 - [国漫 3D漫画 AI图 写真](https://t.me/guoman3)
 - [Deepseek直装](https://t.me/hqswmod)
 - [GROK公益主频道🇨🇳【永久公益】](https://t.me/aild666)
-- [美洽官方频道 美洽官方开户 美洽官方客服订阅号 美洽客服 美洽开户 meiqia xiangu520](https://t.me/meiqia_m4)
+- [京东快递员AI](https://t.me/jdkuaidi)
 
 ## 编程与开发
 
@@ -62,7 +63,6 @@
 - [风向旗参考快讯](https://t.me/xhqcankao)
 - [BY公益内核发布频道](https://t.me/by520a)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
-- [库洛米三角洲/暗区官方频道](https://t.me/kuluomi886)
 - [美国公益通知频道](https://t.me/nutqvq)
 - [🅥武汉东湖🅥](https://t.me/whlou)
 - [TG小树屋｜资源分享&amp;公益代理](https://t.me/xiaoshuwu)
@@ -71,6 +71,7 @@
 - [水原千鹤图鉴通知频道](https://t.me/lizardmh)
 - [SCloudWeb全球服务器](https://t.me/scloudweb_cc)
 - [曹老板白嫖分享社](https://t.me/clbfxs)
+- [即时通讯/网站搭建/软件开发/股票配资/资金盘/交易所/外汇/源码](https://t.me/honke888)
 
 ## 加密货币
 
@@ -81,6 +82,7 @@
 - [Toncoin 中文频道 ✔](https://t.me/toncoin_cn)
 - [TokenPocket-官方频道中文频道其他一律假冒！私聊你的都是骗子！TP钱包](https://t.me/tokenpocket_pt)
 - [中国密码鲸公司 🇨🇳🐳🚀🌖](https://t.me/chinapumpwxc)
+- [东南亚大事件](https://t.me/dny339)
 - [Telo News 简体中文 - 加密货币｜DeFi ｜Web3](https://t.me/telonews_cn)
 - [即时通讯/网站搭建/软件开发/股票配资/资金盘/交易所/外汇/源码](https://t.me/honke888)
 - [永利国际频道s](https://t.me/yonglisl)
@@ -90,8 +92,7 @@
 - [顶级中国人 🇨🇳 DRAGON CALL ☏](https://t.me/chinese_dragon_calls)
 - [Bitget Web3 钱包中文社区—私聊的都是骗子 ✔](https://t.me/bitget_wallet_cn)
 - [现金收U 全国现金 U换现金 中信商行 USDT兑换](https://t.me/trc20_usdtzx)
-- [华人社](https://t.me/hrs6)
-- [皇家国际 线上点击开户](https://t.me/dzpt2518)
+- [海外精品素材❤️高清大图🔥素材大全](https://t.me/sucaib52)
 
 ## 数码科技
 
