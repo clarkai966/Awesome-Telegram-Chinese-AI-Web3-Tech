@@ -10,6 +10,7 @@
 - 🪙 **币圈 CA 首发时间线溯源**：发送任意 EVM / Solana 合约地址，秒查中文 Telegram 最早喊单频道与时间戳
 - 🛡 **真假粉体检**：发送 `/check @频道名` 免费查 30 天真实阅读中位数与 ERR 渗透率，避开刷量僵尸群
 - 📱 **新手必备设置**：[Telegram 官方简体中文汉化包](https://t.me/setlanguage/zh-hans-beta) ｜ iOS 遇 `This channel can't be displayed` 请登录 [Telegram Web](https://web.telegram.org/) 在 `Settings -> Privacy and Security` 开启 `Disable filtering`
+- 📖 **深度实操指南**：[2026 极搜关停替代测评](./guides/jisou-shutdown-alternative-2026.md) ｜ [iOS 无法显示频道解锁](./guides/ios-this-channel-cant-be-displayed-fix.md) ｜ [官方简体中文包直装](./guides/telegram-zh-cn-language-pack-official.md) ｜ [夸克/百度网盘直链秒搜](./guides/telegram-quark-aliyun-baidu-pan-search.md) ｜ [假粉率体检与合约 CA 溯源](./guides/telegram-channel-fake-followers-check-ca-trace.md)
 - 🧭 **Telegram 汉化与解锁实操频道**：[Telegram 简体中文语言包官方直装](https://t.me/zh_hans_pack_guide) ｜ [苹果 iOS 电报解除敏感内容限制教程](https://t.me/ios_sensitive_unlock) ｜ [This channel can't be displayed 解决方法](https://t.me/channel_display_solution) ｜ [Nicegram / Swiftgram 敏感频道解锁指南](https://t.me/nicegram_swiftgram_guide) ｜ [Mac / iPad 电报中文汉化与停用过滤设置](https://t.me/mac_telegram_cn) ｜ [电报新手必读：汉化·解锁限制·找群导航](https://t.me/tg_newbie_guide)
 
 ## 📚 热门中文 Telegram 垂直专题目录（Instant View 秒开）
@@ -35,7 +36,6 @@
 
 - [角色卡集锦](https://t.me/aijueseka)
 - [ai短片、电视剧魔改](https://t.me/mingxingtu5)
-- [Whitelist 频道 (休息中)](https://t.me/whitelist520)
 - [【Ai短剧小镇】镇长回忆录](https://t.me/iq9998)
 - [AI爱好者中文社区](https://t.me/ai_shequ_2)
 - [大肥鱼公益频道（三角洲/暗区）](https://t.me/bigfatfish6)
@@ -51,13 +51,13 @@
 - [Deepseek直装](https://t.me/hqswmod)
 - [GROK公益主频道🇨🇳【永久公益】](https://t.me/aild666)
 - [京东快递员AI](https://t.me/jdkuaidi)
+- [LoopDNS资讯播报](https://t.me/dnspodt)
 
 ## 编程与开发
 
 - [东南亚大事件 @wsvip](https://t.me/wsvip)
-- [telegram 高速飞机代理](https://t.me/hgwzcd)
 - [服务器 ☘️云服务器 ☘️全球服务器](https://t.me/gia8888)
-- [东南亚大事件🅥](https://t.me/pl666)
+- [telegram 高速飞机代理](https://t.me/hgwzcd)
 - [小烧鸡公益频道](https://t.me/appletzpd)
 - [NEP.Anime | 动画仓库](https://t.me/animenep)
 - [风向旗参考快讯](https://t.me/xhqcankao)
@@ -72,6 +72,7 @@
 - [SCloudWeb全球服务器](https://t.me/scloudweb_cc)
 - [曹老板白嫖分享社](https://t.me/clbfxs)
 - [即时通讯/网站搭建/软件开发/股票配资/资金盘/交易所/外汇/源码](https://t.me/honke888)
+- [资源公社 ｜CXSNS Resource Hub](https://t.me/cxsns)
 
 ## 加密货币
 
@@ -138,7 +139,7 @@
 
 ## 新闻资讯
 
-- [东南亚大事件 @svip](https://t.me/u123)
+- [东南亚大事件 @svip](https://t.me/uu88)
 - [柬埔寨｜华人头条](https://t.me/apt6869)
 - [东南亚大事件 @bg009 华人新闻](https://t.me/bg009)
 - [海外头条新闻](https://t.me/hwtt89)
