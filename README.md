@@ -1,6 +1,6 @@
 # Awesome Telegram Chinese AI · Web3 · Tech & Search Directory
 
-> **每日自动验活更新时间**：`2026-12-18` ｜ **核心能力**：`零验证直搜` · `夸克/百度网盘原帖直筛` · `/check 频道假粉率体检` · `链上 CA 首发溯源`
+> **每日自动验活更新时间**：`2026-12-19` ｜ **核心能力**：`零验证直搜` · `夸克/百度网盘原帖直筛` · `/check 频道假粉率体检` · `链上 CA 首发溯源`
 > **一键在 Telegram 搜索全网中文群组、夸克/百度网盘直链与链上 CA 首发溯源**：[**👉 打开 @souluo1bot（搜罗 AI 搜索引擎）**](https://t.me/souluo1bot?start=src_github)
 
 ## 💡 极搜（Jisou）关停后，中文 Telegram 用什么搜群和资源？
@@ -43,15 +43,15 @@
 - [Gemini主频道🇨🇳【永久公益】](https://t.me/grokzs)
 - [Ai动画研究所](https://t.me/aigirllabs)
 - [LLM资源整合](https://t.me/llm_pojia)
-- [AI短视频 国漫精选](https://t.me/aiguoman18)
 - [InfiCheesy无限芝士「资源发布群」](https://t.me/inficheesy)
 - [全球华人资讯](https://t.me/hrzx2)
 - [水原千鹤图鉴通知频道](https://t.me/lizardmh)
 - [白鸽三角洲公益解密](https://t.me/bggyjm)
 - [黑洞资源笔记](https://t.me/piracy6)
 - [国漫 3D漫画 AI图 写真](https://t.me/guoman3)
-- [Deepseek直装](https://t.me/hqswmod)
+- [京东快递员AI](https://t.me/jdkuaidi)
 - [GROK公益主频道🇨🇳【永久公益】](https://t.me/aild666)
+- [京东快递员AI交流群](https://t.me/jdkdiyuan)
 
 ## 编程与开发
 
@@ -59,8 +59,8 @@
 - [telegram 高速飞机代理](https://t.me/hgwzcd)
 - [NEP.Anime | 动画仓库](https://t.me/animenep)
 - [风向旗参考快讯](https://t.me/xhqcankao)
-- [BY公益内核发布频道](https://t.me/by520a)
 - [TP通知频道&lt;有问题置顶找解决&gt;](https://t.me/tpkernel)
+- [BY公益内核发布频道](https://t.me/by520a)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
 - [美国公益通知频道](https://t.me/nutqvq)
 - [落叶公益内核](https://t.me/luoyenb521)
@@ -69,17 +69,16 @@
 - [资源分享 - 软件|网站|工具](https://t.me/lcgfx)
 - [InfiCheesy无限芝士「资源发布群」](https://t.me/inficheesy)
 - [水原千鹤图鉴通知频道](https://t.me/lizardmh)
-- [SCloudWeb全球服务器](https://t.me/scloudweb_cc)
 - [曹老板白嫖分享社](https://t.me/clbfxs)
-- [黑洞资源笔记](https://t.me/piracy6)
-- [即时通讯/网站搭建/软件开发/股票配资/资金盘/交易所/外汇/源码](https://t.me/honke888)
+- [SCloudWeb全球服务器](https://t.me/scloudweb_cc)
+- [资源公社 ｜CXSNS Resource Hub](https://t.me/cxsns)
+- [王者Angel官方频道(天使)](https://t.me/angel_kernel)
 
 ## 加密货币
 
 - [TokenPocket 🔥 TP钱包](https://t.me/tokenpocket_kf15)
 - [海外大事件｜全球热点·新闻·爆料](https://t.me/ton689)
 - [环球🌍资讯](https://t.me/sosoee)
-- [东南亚大事件](https://t.me/djs123)
 - [炒币分析币圈分享](https://t.me/ylf66)
 - [im钱包 imtoken钱包官方中文频道](https://t.me/imtoken_cic)
 - [Toncoin 中文频道 ✔](https://t.me/toncoin_cn)
@@ -87,19 +86,24 @@
 - [欧易OKB赚币官方社区🇨🇳](https://t.me/okxweb3cn)
 - [imtoken☘️im钱包-中文社区](https://t.me/imtoken_tv)
 - [Telo News 简体中文 - 加密货币｜DeFi ｜Web3](https://t.me/telonews_cn)
-- [即时通讯/网站搭建/软件开发/股票配资/资金盘/交易所/外汇/源码](https://t.me/honke888)
 - [永利国际频道s](https://t.me/yonglisl)
+- [即时通讯/网站搭建/软件开发/股票配资/资金盘/交易所/外汇/源码](https://t.me/honke888)
 - [方程式新闻 EquationNews](https://t.me/bwenews)
 - [敏感经济信息分享](https://t.me/pelosi3)
 - [账号 手机卡 刷粉刷赞 接码全品类超市](https://t.me/hsnusbhshvsgjsjs)
 - [东莞欲春宫](https://t.me/myweb3cloud)
 - [Bitget海外华语社区](https://t.me/bitget_cnofficial)
+- [TRX兑换 能量租赁 买TRX 兑换TRX](https://t.me/trx11668899)
 
 ## 数码科技
 
+- [暗精灵通知频道](https://t.me/anjingling)
 - [黑科技软件资源分享](https://t.me/kkaifenxiang)
+- [竹叶海三角洲公益频道](https://t.me/z77777b)
+- [【免费短信轰炸】 - 免费轰炸机 / 呼死你 /电话轰炸](https://t.me/abcclabc)
+- [小烧鸡公益频道](https://t.me/appletzpd)
 - [Whitelist 频道 (休息中)](https://t.me/whitelist520)
-- [بث مباشر مباراة الرياض الاتحاد مباراه](https://t.me/oj_t4)
+- [بث مباشر مباراة ريال مدريد مباراه](https://t.me/oj_t4)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
 - [频道索引&amp;推荐](https://t.me/recommend3)
 - [ASMR\_ONE 频道](https://t.me/asmr_one_chan)
@@ -111,20 +115,18 @@
 - [无双资源分享 VPN|mod软件|实用网站|美图分享](https://t.me/wsfenxiang)
 - [秋名山巨魔俱乐部](https://t.me/ae86_ios)
 - [一元机场 频道](https://t.me/yyjc_channel)
-- [资源公社 ｜CXSNS Resource Hub](https://t.me/cxsns)
-- [飞鱼资源分享|冲浪指南|软件工具](https://t.me/feiyu123)
-- [黄豆短剧｜官方群](https://t.me/hddj2026)
-- [AGI公益](https://t.me/agi7891)
 
 ## 学术与教育
 
-- [بث مباشر مباراة الرياض الاتحاد مباراه](https://t.me/oj_t4)
+- [بث مباشر مباراة ريال مدريد مباراه](https://t.me/oj_t4)
+- [阅读/小说/书源](https://t.me/iloveyuedu)
 - [学习资料分享](https://t.me/xuendj1)
 - [大学生情侣泄密](https://t.me/redushunv)
 - [曹老板白嫖分享社](https://t.me/clbfxs)
-- [华人社-全球华人两岸一家亲](https://t.me/hrs4)
+- [黑洞资源笔记](https://t.me/piracy6)
+- [华人社-全球华人两岸一家亲](https://t.me/hrs6)
 - [Magazine｜期刊杂志｜考公｜中文 | 网课分享](https://t.me/qikan2026)
-- [少数派sspai](https://t.me/sspai)
+- [ابن الرافدين](https://t.me/abn_iq4)
 - [资料整理分享](https://t.me/xuexiziliao111)
 - [考公考研自习室](https://t.me/wpzyk)
 - [精选网盘资源](https://t.me/jxwpzy)
@@ -134,26 +136,24 @@
 - [马来西亚❤️‍🔥华人生活通](https://t.me/malaixiyasm)
 - [英语&amp;学习资源宝库|EnglishVault](https://t.me/wuwuwuenglish)
 - [IELTS Resources (Scroll 上去搵練習)](https://t.me/ielts_resources_hk)
-- [重生了，现在我要学习](https://t.me/ruqnjianzhengxiu1)
-- [全网教程|资料|网课|资源|阿里云盘|网赚|百度网盘|电影|电子书|免费分享](https://t.me/quanwangzy)
 
 ## 新闻资讯
 
-- [东南亚大事件 @svip](https://t.me/okdb)
+- [东南亚大事件 @svip](https://t.me/bx666)
 - [柬埔寨｜华人头条](https://t.me/apt6869)
 - [东南亚大事件 @bg009 华人新闻](https://t.me/bg009)
 - [华人大事件](https://t.me/bg2222)
-- [海外头条新闻](https://t.me/hwtt89)
 - [东南亚大事件](https://t.me/svipai)
+- [海外头条新闻](https://t.me/hwtt89)
 - [东南亚闯荡记🪐](https://t.me/ac666)
 - [东南亚大事件 @dsj888](https://t.me/bx6699)
 - [东南亚大事件实时新闻【皇冠娱乐独家冠名】](https://t.me/zghjsj)
 - [全球华人大事件(百事帮)](https://t.me/hr99999)
-- [奇趣百科💥](https://t.me/qiqubaike)
 - [安危大事件‼️|东南亚头条NO.1](https://t.me/baoguangba88)
+- [奇趣百科💥](https://t.me/qiqubaike)
 - [中文吃瓜中心沙雕日常 🍉](https://t.me/chigua_a)
 - [东南亚快讯](https://t.me/dnyzb999)
 - [东南亚大事件 @wsvip](https://t.me/wsvip)
+- [海外大事件｜全球热点·新闻·爆料](https://t.me/hwdsjcom)
 - [东南亚大事件实事汇](https://t.me/aaaaahz)
 - [吃瓜群众12316猎奇新闻视频](https://t.me/cg12316)
-- [内涵段子 🔥搞笑视频 天🌐下](https://t.me/pl999)
