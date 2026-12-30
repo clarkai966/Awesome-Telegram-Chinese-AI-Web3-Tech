@@ -1,6 +1,6 @@
 # Awesome Telegram Chinese AI · Web3 · Tech & Search Directory
 
-> **每日自动验活更新时间**：`2026-12-30` ｜ **核心能力**：`零验证直搜` · `夸克/百度网盘原帖直筛` · `/check 频道假粉率体检` · `链上 CA 首发溯源`
+> **每日自动验活更新时间**：`2026-12-31` ｜ **核心能力**：`零验证直搜` · `夸克/百度网盘原帖直筛` · `/check 频道假粉率体检` · `链上 CA 首发溯源`
 > **一键在 Telegram 搜索全网中文群组、夸克/百度网盘直链与链上 CA 首发溯源**：[**👉 打开 @souluo1bot（搜罗 AI 搜索引擎）**](https://t.me/souluo1bot?start=src_github)
 
 ## 💡 极搜（Jisou）关停后，中文 Telegram 用什么搜群和资源？
@@ -96,7 +96,6 @@
 - [telegram 高速飞机代理](https://t.me/hgwzcd)
 - [风向旗参考快讯](https://t.me/xhqcankao)
 - [NEP.Anime | 动画仓库](https://t.me/animenep)
-- [Ta的小窝](https://t.me/taxd520)
 - [CDN—服务器—小困包](https://t.me/daye1144)
 - [RT完美驱动发布频道](https://t.me/rtdrivers)
 - [BY公益内核发布频道](https://t.me/by520a)
@@ -111,6 +110,7 @@
 - [资源分享 - 软件|网站|工具](https://t.me/lcgfx)
 - [InfiCheesy无限芝士「资源发布群」](https://t.me/inficheesy)
 - [水原千鹤图鉴通知频道](https://t.me/lizardmh)
+- [曹老板白嫖分享社](https://t.me/clbfxs)
 
 ## 加密货币
 
@@ -126,11 +126,11 @@
 - [博达-柬埔寨资讯实时资讯](https://t.me/ku2145)
 - [欧易OKB赚币官方社区🇨🇳](https://t.me/okxweb3cn)
 - [中国密码鲸公司 🇨🇳🐳🚀🌖](https://t.me/chinapumpwxc)
-- [imtoken☘️im钱包-中文社区](https://t.me/imtoken_tv)
 - [Telo News 简体中文 - 加密货币｜DeFi ｜Web3](https://t.me/telonews_cn)
 - [永利国际频道s](https://t.me/yonglisl)
 - [方程式新闻 EquationNews](https://t.me/bwenews)
 - [敏感经济信息分享](https://t.me/pelosi3)
+- [imtoken☘️im钱包-中文社区](https://t.me/imtoken_tv)
 - [【欧易下载】【欧易注册】【欧易教程】](https://t.me/okxjc_cn)
 
 ## 数码科技
@@ -151,7 +151,7 @@
 - [资源公社 ｜CXSNS Resource Hub](https://t.me/cxsns)
 - [起源内核官方频道](https://t.me/qy960)
 - [少萝之家中转群 （防失联）](https://t.me/fggg7890)
-- [飞鱼资源分享|冲浪指南|软件工具](https://t.me/feiyu123)
+- [飞鱼资源分享|冲浪指南|软件工具](https://t.me/catlucky3)
 - [黄豆短剧｜官方群](https://t.me/hddj2026)
 
 ## 学术与教育
@@ -162,7 +162,6 @@
 - [華人社-全球華人兩岸一家親](https://t.me/hrs6)
 - [Magazine｜期刊杂志｜考公｜中文 | 网课分享](https://t.me/qikan2026)
 - [【西南助考】考试作弊/抢手助考](https://t.me/xnzhukao)
-- [资料整理分享](https://t.me/xuexiziliao111)
 - [考公考研自习室](https://t.me/wpzyk)
 - [吉隆坡|槟城|新山马来西亚](https://t.me/studygroup104)
 - [精选网盘资源](https://t.me/jxwpzy)
@@ -174,13 +173,14 @@
 - [英语&amp;学习资源宝库|EnglishVault](https://t.me/wuwuwuenglish)
 - [IELTS Resources (Scroll 上去搵練習)](https://t.me/ielts_resources_hk)
 - [文案素材～时空🔥](https://t.me/wasc0016)
+- [重生了，现在我要学习](https://t.me/ruqnjianzhengxiu1)
 
 ## 新闻资讯
 
 - [东南亚大事件 @svip](https://t.me/bx666)
 - [柬埔寨｜华人头条](https://t.me/apt6869)
 - [华人大事件@bg2222](https://t.me/bg3693)
-- [东南亚闯荡记🪐](https://t.me/uu134)
+- [东南亚闯荡记🪐](https://t.me/pg134)
 - [东南亚大事件 @dsj888](https://t.me/bx6699)
 - [东南亚大事件](https://t.me/bx666_tx174_tx145_yy123)
 - [海外大事件｜全球热点·新闻·爆料](https://t.me/ton689)
@@ -193,5 +193,5 @@
 - [东南亚热点前线](https://t.me/dnyqe)
 - [中文吃瓜中心沙雕日常 🍉](https://t.me/chigua_a)
 - [东南亚大事件实事汇](https://t.me/aaaaahz)
-- [内涵段子 🔥搞笑视频 天🌐下](https://t.me/pl999)
+- [内涵段子 🔥搞笑视频 天🌐下](https://t.me/txnhdz)
 - [东南亚纸飞机新闻](https://t.me/fffff86666)
