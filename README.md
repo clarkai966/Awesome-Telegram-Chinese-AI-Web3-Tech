@@ -74,7 +74,6 @@
 
 - [角色卡集锦](https://t.me/aijueseka)
 - [ai短片、电视剧魔改](https://t.me/mingxingtu5)
-- [今天你想跑路了吗？？](https://t.me/getoutforchina)
 - [【Ai短剧小镇】镇长回忆录](https://t.me/iq9998)
 - [AI爱好者中文社区](https://t.me/ai_shequ_2)
 - [Gemini主频道🇨🇳【永久公益】](https://t.me/grokzs)
@@ -90,6 +89,7 @@
 - [京东快递员AI交流群](https://t.me/jdkdiyuan)
 - [国漫 3D漫画 AI图 写真](https://t.me/guoman3)
 - [507出海【雲控】Wa/TG/Line/Signal/Ins(IG)/Twitter(x)/FaceBook/Viber](https://t.me/chuhai_507ai)
+- [GROK公益主频道🇨🇳【永久公益】](https://t.me/aild666)
 
 ## 编程与开发
 
@@ -97,10 +97,10 @@
 - [风向旗参考快讯](https://t.me/xhqcankao)
 - [NEP.Anime | 动画仓库](https://t.me/animenep)
 - [Ta的小窝](https://t.me/taxd520)
+- [CDN—服务器—小困包](https://t.me/daye1144)
 - [RT完美驱动发布频道](https://t.me/rtdrivers)
 - [BY公益内核发布频道](https://t.me/by520a)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
-- [CDN—服务器—小困包](https://t.me/daye1144)
 - [起源官方](https://t.me/nc6660006)
 - [阿灵的个人频道(文件存放)](https://t.me/aling521)
 - [美国公益通知频道](https://t.me/nutqvq)
