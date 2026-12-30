@@ -166,6 +166,7 @@
 - [【西南助考】考试作弊/抢手助考](https://t.me/xnzhukao)
 - [资料整理分享](https://t.me/xuexiziliao111)
 - [考公考研自习室](https://t.me/wpzyk)
+- [源头TK.FB.GG广告户](https://t.me/tkfbgg01)
 - [吉隆坡|槟城|新山马来西亚](https://t.me/studygroup104)
 - [精选网盘资源](https://t.me/jxwpzy)
 - [书墨资源](https://t.me/shumozy)
@@ -173,11 +174,10 @@
 - [免费教程下载-网盘资源-VIP付费网课|影视音乐](https://t.me/qianxingba1)
 - [马来西亚❤️‍🔥华人生活通](https://t.me/malaixiyasm)
 - [🇲🇾 大马华人百事通｜华人便民服务](https://t.me/svi881)
-- [英语&amp;学习资源宝库|EnglishVault](https://t.me/wuwuwuenglish)
 
 ## 新闻资讯
 
-- [东南亚大事件 @svip](https://t.me/bx666)
+- [东南亚大事件 @svip](https://t.me/bx555)
 - [柬埔寨｜华人头条](https://t.me/apt6869)
 - [华人大事件@bg2222](https://t.me/bg3693)
 - [东南亚闯荡记🪐](https://t.me/pg134)
