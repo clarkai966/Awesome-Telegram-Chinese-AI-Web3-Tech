@@ -102,7 +102,7 @@
 - [风向旗参考快讯](https://t.me/xhqcankao)
 - [NEP.Anime | 动画仓库](https://t.me/animenep)
 - [CDN—服务器—小困包](https://t.me/daye1144)
-- [BY公益内核发布频道](https://t.me/by520a)
+- [BY公益内核发布频道](https://t.me/ss_00)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
 - [起源官方](https://t.me/nc6660006)
 - [美国公益通知频道](https://t.me/nutqvq)
@@ -143,7 +143,6 @@
 - [黑科技软件资源分享](https://t.me/heikeji1)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
 - [起源官方](https://t.me/nc6660006)
-- [海外大事件](https://t.me/jza88)
 - [ASMR\_ONE 频道](https://t.me/asmr_one_chan)
 - [好困东南亚大事件](https://t.me/hkdnydsj)
 - [TG小树屋｜资源分享&amp;公益代理](https://t.me/xiaoshuwu)
@@ -158,6 +157,7 @@
 - [少萝之家中转群 （防失联）](https://t.me/fggg7890)
 - [飞鱼资源分享|冲浪指南|软件工具](https://t.me/feiyu123)
 - [黄豆短剧｜官方群](https://t.me/hddj2026)
+- [高速机场:哆啦A梦VPN 官方频道 翻墙梯子 IEPL专线机场 特殊网络跨境电商](https://t.me/vpnong)
 
 ## 学术与教育
 
@@ -187,8 +187,8 @@
 - [华人大事件@bg2222](https://t.me/bg3693)
 - [东南亚闯荡记🪐](https://t.me/pg134)
 - [东南亚大事件 @dsj888](https://t.me/bx6699)
-- [东南亚大事件](https://t.me/bx666_tx174_tx145_yy123)
 - [海外大事件｜全球热点·新闻·爆料](https://t.me/ton689)
+- [东南亚大事件](https://t.me/bx666_tx174_tx145_yy123)
 - [东南亚大事件实时新闻【皇冠娱乐独家冠名】](https://t.me/zghjsj)
 - [全球华人大事件(百事帮)](https://t.me/hr99999)
 - [奇趣百科💥](https://t.me/qiqubaike)
