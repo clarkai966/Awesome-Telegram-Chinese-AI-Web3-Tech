@@ -105,7 +105,6 @@
 - [BY公益内核发布频道](https://t.me/by520a)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
 - [起源官方](https://t.me/nc6660006)
-- [阿灵的个人频道(文件存放)](https://t.me/aling521)
 - [美国公益通知频道](https://t.me/nutqvq)
 - [🅥武汉东湖🅥](https://t.me/whlou)
 - [服务器 🥇云服务器 🥇小困包](https://t.me/daye116)
@@ -116,6 +115,7 @@
 - [曹老板白嫖分享社](https://t.me/clbfxs)
 - [黑洞资源笔记](https://t.me/piracy6)
 - [SCloudWeb全球服务器](https://t.me/scloudweb_cc)
+- [CMLiussss 技术干货分享](https://t.me/cmliussss_channel)
 
 ## 加密货币
 
@@ -182,7 +182,7 @@
 
 ## 新闻资讯
 
-- [东南亚大事件 @svip](https://t.me/bx666)
+- [东南亚大事件 @svip](https://t.me/okdbbot)
 - [柬埔寨｜华人头条](https://t.me/apt6869)
 - [华人大事件@bg2222](https://t.me/bg3693)
 - [东南亚闯荡记🪐](https://t.me/pg134)
