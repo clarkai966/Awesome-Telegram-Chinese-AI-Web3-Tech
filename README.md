@@ -31,6 +31,13 @@
 - [独立开发者出海、SaaS 变现与增长黑客 Telegram 中文社群](https://telegra.ph/独立开发者出海SaaS-变现与增长黑客-Telegram-中文社群-12-15)
 - [Steam 喜加一、Switch / PS5 主机与热门手游 Telegram 中文群组](https://telegra.ph/Steam-喜加一Switch--PS5-主机与热门手游-Telegram-中文群组-12-15)
 - [Telegram 新手必读：官方简体中文汉化、解除限制与实用频道指南](https://telegra.ph/Telegram-新手必读官方简体中文汉化解除限制与实用频道指南-12-15)
+- [2026 高清漫画与轻小说电子书资源 Telegram 中文频道](https://telegra.ph/2026-高清漫画与轻小说电子书资源-Telegram-中文频道-01-01) · [搜罗站内专题](https://souluo.org/s/%E9%AB%98%E6%B8%85%E6%BC%AB%E7%94%BB%E7%94%B5%E5%AD%90%E4%B9%A6%E8%B5%84%E6%BA%90)
+- [2026 财经股票趋势与投研复盘视频 Telegram 中文频道](https://telegra.ph/2026-财经股票趋势与投研复盘视频-Telegram-中文频道-01-01) · [搜罗站内专题](https://souluo.org/s/%E8%B4%A2%E7%BB%8F%E8%82%A1%E7%A5%A8%E5%A4%8D%E7%9B%98%E8%A7%86%E9%A2%91)
+- [2026 影视剧本与短剧创作电子书 PDF Telegram 频道](https://telegra.ph/2026-影视剧本与短剧创作电子书-PDF-Telegram-频道-01-01) · [搜罗站内专题](https://souluo.org/s/%E5%89%A7%E6%9C%AC%E5%86%99%E4%BD%9C%E7%94%B5%E5%AD%90%E4%B9%A6PDF)
+- [2026 「旅行」Telegram 中文精选频道与资源群组导航](https://telegra.ph/2026-旅行Telegram-中文精选频道与资源群组导航-12-26) · [搜罗站内专题](https://souluo.org/s/%E6%97%85%E8%A1%8C)
+- [2026 「影视」Telegram 中文精选频道与资源群组导航](https://telegra.ph/2026-影视Telegram-中文精选频道与资源群组导航-12-26) · [搜罗站内专题](https://souluo.org/s/%E5%BD%B1%E8%A7%86)
+- [2026 PDF 电子书与原著小说书库 Telegram 中文频道精选](https://telegra.ph/2026-PDF-电子书与原著小说书库-Telegram-中文频道精选-01-01) · [搜罗站内专题](https://souluo.org/s/PDF%E7%94%B5%E5%AD%90%E4%B9%A6%E5%B0%8F%E8%AF%B4%E4%B9%A6%E5%BA%93)
+- [2026 4K 影视后期与剪辑设计视频素材 Telegram 频道](https://telegra.ph/2026-4K-影视后期与剪辑设计视频素材-Telegram-频道-01-01) · [搜罗站内专题](https://souluo.org/s/4K%E5%89%AA%E8%BE%91%E8%AE%BE%E8%AE%A1%E8%A7%86%E9%A2%91%E7%B4%A0%E6%9D%90)
 - [2026 高清考研名师公开课视频资料 Telegram 中文频道](https://telegra.ph/2026-高清考研名师公开课视频资料-Telegram-中文频道-12-31) · [搜罗站内专题](https://souluo.org/s/%E9%AB%98%E6%B8%85%E8%80%83%E7%A0%94%E5%85%AC%E5%BC%80%E8%AF%BE%E8%A7%86%E9%A2%91)
 - [2026 阿里云盘新番动漫与剧场版 Telegram 中文频道](https://telegra.ph/2026-阿里云盘新番动漫与剧场版-Telegram-中文频道-12-31) · [搜罗站内专题](https://souluo.org/s/%E9%98%BF%E9%87%8C%E4%BA%91%E7%9B%98%E5%8A%A8%E6%BC%AB%E5%90%88%E9%9B%86)
 - [2026 「电影」Telegram 中文精选频道与资源群组导航](https://telegra.ph/2026-电影Telegram-中文精选频道与资源群组导航-12-26) · [搜罗站内专题](https://souluo.org/s/%E7%94%B5%E5%BD%B1)
@@ -72,8 +79,6 @@
 - [2026 中文 Telegram 币圈聪明钱与链上 Alpha 频道精选](https://telegra.ph/2026-中文-Telegram-币圈聪明钱与链上-Alpha-频道精选-12-24) · [搜罗站内专题](https://souluo.org/s/%E5%B8%81%E5%9C%88Web3)
 - [2026 「机场」Telegram 中文精选频道与资源群组导航](https://telegra.ph/2026-机场Telegram-中文精选频道与资源群组导航-12-27) · [搜罗站内专题](https://souluo.org/s/%E6%9C%BA%E5%9C%BA)
 - [2026 「网盘」Telegram 中文精选频道与资源群组导航](https://telegra.ph/2026-网盘Telegram-中文精选频道与资源群组导航-12-26) · [搜罗站内专题](https://souluo.org/s/%E7%BD%91%E7%9B%98)
-- [2026 「旅行」Telegram 中文精选频道与资源群组导航](https://telegra.ph/2026-旅行Telegram-中文精选频道与资源群组导航-12-26) · [搜罗站内专题](https://souluo.org/s/%E6%97%85%E8%A1%8C)
-- [2026 「影视」Telegram 中文精选频道与资源群组导航](https://telegra.ph/2026-影视Telegram-中文精选频道与资源群组导航-12-26) · [搜罗站内专题](https://souluo.org/s/%E5%BD%B1%E8%A7%86)
 
 ## AI与大模型
 
@@ -85,7 +90,7 @@
 - [Gemini主频道🇨🇳【永久公益】](https://t.me/grokzs)
 - [🔶🔹吃瓜黑料🔸🔷暗网导航🔸🔶Ai搜索](https://t.me/smzhcn)
 - [Ai动画研究所](https://t.me/aigirllabs)
-- [LLM资源整合](https://t.me/llm_pojia)
+- [LLM公益资源](https://t.me/llm_pojia)
 - [InfiCheesy无限芝士「资源发布群」](https://t.me/inficheesy)
 - [水原千鹤图鉴通知频道](https://t.me/lizardmh)
 - [花落改文件『永久免费』](https://t.me/hualuo888)
@@ -132,7 +137,7 @@
 - [中国密码鲸公司 🇨🇳🐳🚀🌖](https://t.me/chinapumpwxc)
 - [Telo News 简体中文 - 加密货币｜DeFi ｜Web3](https://t.me/telonews_cn)
 - [永利国际频道s](https://t.me/yonglisl)
-- [方程式新闻 EquationNews](https://t.me/equationnews)
+- [方程式新闻 EquationNews](https://t.me/bwenews)
 - [敏感经济信息分享](https://t.me/pelosi3)
 - [imtoken☘️im钱包-中文社区](https://t.me/imtoken_tv)
 - [【欧易下载】【欧易注册】【欧易教程】](https://t.me/okxjc_cn)
@@ -171,7 +176,6 @@
 - [吉隆坡|槟城|新山马来西亚](https://t.me/studygroup104)
 - [精选网盘资源](https://t.me/jxwpzy)
 - [书墨资源](https://t.me/shumozy)
-- [三好学生（学习）](https://t.me/djdjdndndn12)
 - [免费教程下载-网盘资源-VIP付费网课|影视音乐](https://t.me/qianxingba1)
 - [马来西亚❤️‍🔥华人生活通](https://t.me/malaixiyasm)
 - [🇲🇾 大马华人百事通｜华人便民服务](https://t.me/svi881)
@@ -179,6 +183,7 @@
 - [IELTS Resources (Scroll 上去搵練習)](https://t.me/ielts_resources_hk)
 - [重生了，现在我要学习](https://t.me/ruqnjianzhengxiu1)
 - [全网教程|资料|网课|资源|阿里云盘|网赚|百度网盘|电影|电子书|免费分享](https://t.me/quanwangzy)
+- [西安车队中转站](https://t.me/xachedui)
 
 ## 新闻资讯
 
@@ -198,5 +203,5 @@
 - [东南亚热点前线](https://t.me/dnyqe)
 - [中文吃瓜中心沙雕日常 🍉](https://t.me/chigua_a)
 - [东南亚大事件实事汇](https://t.me/aaaaahz)
-- [内涵段子 🔥搞笑视频 天🌐下](https://t.me/txnhdz)
+- [内涵段子 🔥搞笑视频 天🌐下](https://t.me/pl999)
 - [东南亚纸飞机新闻](https://t.me/fffff86666)
