@@ -87,8 +87,10 @@
 - [今天你想跑路了吗？？](https://t.me/getoutforchina)
 - [【Ai短剧小镇】镇长回忆录](https://t.me/iq9998)
 - [AI爱好者中文社区](https://t.me/ai_shequ_2)
+- [东南亚大事件](https://t.me/baoguashe)
 - [Gemini主频道🇨🇳【永久公益】](https://t.me/grokzs)
 - [🔶🔹吃瓜黑料🔸🔷暗网导航🔸🔶Ai搜索](https://t.me/smzhcn)
+- [海外大事件](https://t.me/jza88)
 - [Ai动画研究所](https://t.me/aigirllabs)
 - [LLM公益资源](https://t.me/llm_pojia)
 - [InfiCheesy无限芝士「资源发布群」](https://t.me/inficheesy)
@@ -98,8 +100,6 @@
 - [京东快递员AI](https://t.me/jdkuaidi)
 - [京东快递员AI交流群](https://t.me/jdkdiyuan)
 - [凯撒内核官方频道](https://t.me/zpgnb)
-- [国漫 3D漫画 AI图 写真](https://t.me/guoman3)
-- [507出海【雲控】Wa/TG/Line/Signal/Ins(IG)/Twitter(x)/FaceBook/Viber](https://t.me/chuhai_507ai)
 
 ## 编程与开发
 
@@ -107,7 +107,7 @@
 - [风向旗参考快讯](https://t.me/xhqcankao)
 - [NEP.Anime | 动画仓库](https://t.me/animenep)
 - [CDN—服务器—小困包](https://t.me/daye1144)
-- [BY公益内核发布频道](https://t.me/by520a)
+- [BY公益内核发布频道](https://t.me/ss_00)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
 - [美国公益通知频道](https://t.me/nutqvq)
 - [🅥武汉东湖🅥](https://t.me/whlou)
@@ -133,6 +133,7 @@
 - [im钱包 imtoken钱包官方中文频道](https://t.me/imtoken_cic)
 - [imtoken官方频道 请认准本频道为唯一官方中文社区！](https://t.me/imtoken_cici)
 - [博达-柬埔寨资讯实时资讯](https://t.me/ku2145)
+- [赏金猎人全球银行研究中心](https://t.me/sl885577)
 - [欧易OKB赚币官方社区🇨🇳](https://t.me/okxweb3cn)
 - [中国密码鲸公司 🇨🇳🐳🚀🌖](https://t.me/chinapumpwxc)
 - [Telo News 简体中文 - 加密货币｜DeFi ｜Web3](https://t.me/telonews_cn)
@@ -141,7 +142,6 @@
 - [敏感经济信息分享](https://t.me/pelosi3)
 - [imtoken☘️im钱包-中文社区](https://t.me/imtoken_tv)
 - [【欧易下载】【欧易注册】【欧易教程】](https://t.me/okxjc_cn)
-- [Bitget海外华语社区](https://t.me/bitget_cnofficial)
 
 ## 数码科技
 
@@ -190,8 +190,8 @@
 - [东南亚大事件 @svip](https://t.me/bx555)
 - [柬埔寨｜华人头条](https://t.me/apt6869)
 - [华人大事件@bg2222](https://t.me/bg3693)
-- [东南亚大事件 @dsj888](https://t.me/bx6699)
 - [海外大事件｜全球热点·新闻·爆料](https://t.me/ton689)
+- [东南亚大事件 @dsj888](https://t.me/bx6699)
 - [东南亚大事件](https://t.me/bx666_tx174_tx145_yy123)
 - [东南亚闯荡记🪐](https://t.me/pg134)
 - [东南亚大事件实时新闻【皇冠娱乐独家冠名】](https://t.me/zghjsj)
@@ -202,6 +202,6 @@
 - [吃瓜群众12316猎奇新闻视频](https://t.me/cg12316)
 - [东南亚热点前线](https://t.me/dnyqe)
 - [中文吃瓜中心沙雕日常 🍉](https://t.me/chigua_a)
-- [东南亚大事件实事汇](https://t.me/aaaaahz)
 - [内涵段子 🔥搞笑视频 天🌐下](https://t.me/pl999)
 - [东南亚纸飞机新闻](https://t.me/fffff86666)
+- [东南亚大事件实事汇](https://t.me/aaaaahz)
