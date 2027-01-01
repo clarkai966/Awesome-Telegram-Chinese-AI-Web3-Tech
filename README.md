@@ -162,7 +162,7 @@
 - [飞鱼资源分享|冲浪指南|软件工具](https://t.me/feiyu123)
 - [黄豆短剧｜官方群](https://t.me/hddj2026)
 - [高速机场:哆啦A梦VPN 官方频道 翻墙梯子 IEPL专线机场 特殊网络跨境电商](https://t.me/vpnong)
-- [Ehviewer(xiaojieonly)通知以及Q&amp;A](https://t.me/ehviewer_xiaojieonly_channel)
+- [小声逼逼](https://t.me/me888888888888)
 
 ## 学术与教育
 
@@ -176,6 +176,7 @@
 - [吉隆坡|槟城|新山马来西亚](https://t.me/studygroup104)
 - [精选网盘资源](https://t.me/jxwpzy)
 - [书墨资源](https://t.me/shumozy)
+- [副业赚钱探索指南](https://t.me/text1024)
 - [免费教程下载-网盘资源-VIP付费网课|影视音乐](https://t.me/qianxingba1)
 - [马来西亚❤️‍🔥华人生活通](https://t.me/malaixiyasm)
 - [🇲🇾 大马华人百事通｜华人便民服务](https://t.me/svi881)
@@ -183,11 +184,10 @@
 - [IELTS Resources (Scroll 上去搵練習)](https://t.me/ielts_resources_hk)
 - [重生了，现在我要学习](https://t.me/ruqnjianzhengxiu1)
 - [全网教程|资料|网课|资源|阿里云盘|网赚|百度网盘|电影|电子书|免费分享](https://t.me/quanwangzy)
-- [西安车队中转站](https://t.me/xachedui)
 
 ## 新闻资讯
 
-- [东南亚大事件 @svip](https://t.me/bx666)
+- [东南亚大事件 @svip](https://t.me/bx555)
 - [柬埔寨｜华人头条](https://t.me/apt6869)
 - [华人大事件@bg2222](https://t.me/bg3693)
 - [东南亚大事件 @dsj888](https://t.me/bx6699)
