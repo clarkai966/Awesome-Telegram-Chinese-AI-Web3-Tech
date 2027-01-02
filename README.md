@@ -90,6 +90,7 @@
 - [角色卡集锦](https://t.me/aijueseka)
 - [ai短片、电视剧魔改](https://t.me/mingxingtu5)
 - [今天你想跑路了吗？？](https://t.me/getoutforchina)
+- [推特女菩萨 b站博主合集](https://t.me/jxnnk66)
 - [AI爱好者中文社区](https://t.me/ai_shequ_2)
 - [【Ai短剧小镇】镇长回忆录](https://t.me/iq9998)
 - [🔶🔹吃瓜黑料🔸🔷暗网导航🔸🔶Ai搜索](https://t.me/smzhcn)
@@ -98,7 +99,6 @@
 - [LLM公益资源](https://t.me/llm_pojia)
 - [InfiCheesy无限芝士「资源发布群」](https://t.me/inficheesy)
 - [水原千鹤图鉴通知频道](https://t.me/lizardmh)
-- [花落改文件『永久免费』](https://t.me/hualuo888)
 - [全球华人资讯](https://t.me/hrzx2)
 - [Kclub](https://t.me/kclub)
 - [京东快递员AI](https://t.me/jdkuaidi)
@@ -111,6 +111,7 @@
 - [telegram 高速飞机代理](https://t.me/hgwzcd)
 - [风向旗参考快讯](https://t.me/xhqcankao)
 - [NEP.Anime | 动画仓库](https://t.me/animenep)
+- [RT完美驱动发布频道](https://t.me/rtdrivers)
 - [CDN—服务器—小困包](https://t.me/daye1144)
 - [BY公益内核发布频道](https://t.me/by520a)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
@@ -125,7 +126,6 @@
 - [曹老板白嫖分享社](https://t.me/clbfxs)
 - [黑洞资源笔记](https://t.me/piracy6)
 - [SCloudWeb全球服务器](https://t.me/scloudweb_cc)
-- [CMLiussss 技术干货分享](https://t.me/cmliussss_channel)
 
 ## 加密货币
 
@@ -152,6 +152,7 @@
 
 - [黑科技软件资源分享](https://t.me/heikeji1)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
+- [起源官方](https://t.me/nc6660006)
 - [ASMR\_ONE 频道](https://t.me/asmr_one_chan)
 - [TG小树屋｜资源分享&amp;公益代理](https://t.me/xiaoshuwu)
 - [软件资源分享](https://t.me/tkdashen)
@@ -167,7 +168,6 @@
 - [黄豆短剧｜官方群](https://t.me/hddj2026)
 - [高速机场:哆啦A梦VPN 官方频道 翻墙梯子 IEPL专线机场 特殊网络跨境电商](https://t.me/vpnong)
 - [巨魔商店 Chat](https://t.me/trollstorepro)
-- [通知通知通知！！！](https://t.me/tghxkm)
 
 ## 学术与教育
 
@@ -202,7 +202,6 @@
 - [东南亚大事件实时新闻【皇冠娱乐独家冠名】](https://t.me/zghjsj)
 - [全球华人大事件(百事帮)](https://t.me/hr99999)
 - [奇趣百科💥](https://t.me/qiqubaike)
-- [新东南亚大事件｜爆料｜即时新闻](https://t.me/vipoo666)
 - [东南亚快讯](https://t.me/dnyzb999)
 - [吃瓜群众12316猎奇新闻视频](https://t.me/cg12316)
 - [东南亚热点前线](https://t.me/dnyqe)
@@ -210,3 +209,4 @@
 - [内涵段子 🔥搞笑视频 天🌐下](https://t.me/pl999)
 - [东南亚纸飞机新闻](https://t.me/fffff86666)
 - [东南亚大事件-情报局🔴](https://t.me/tx969)
+- [东南亚大事件实事汇](https://t.me/aaaaahz)
