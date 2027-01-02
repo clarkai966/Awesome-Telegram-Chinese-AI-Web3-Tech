@@ -90,8 +90,8 @@
 - [角色卡集锦](https://t.me/aijueseka)
 - [ai短片、电视剧魔改](https://t.me/mingxingtu5)
 - [今天你想跑路了吗？？](https://t.me/getoutforchina)
-- [【Ai短剧小镇】镇长回忆录](https://t.me/iq9998)
 - [AI爱好者中文社区](https://t.me/ai_shequ_2)
+- [【Ai短剧小镇】镇长回忆录](https://t.me/iq9998)
 - [🔶🔹吃瓜黑料🔸🔷暗网导航🔸🔶Ai搜索](https://t.me/smzhcn)
 - [一只咪的窝](https://t.me/luoyenb521)
 - [Ai动画研究所](https://t.me/aigirllabs)
@@ -100,11 +100,11 @@
 - [水原千鹤图鉴通知频道](https://t.me/lizardmh)
 - [花落改文件『永久免费』](https://t.me/hualuo888)
 - [全球华人资讯](https://t.me/hrzx2)
+- [Kclub](https://t.me/kclub)
 - [京东快递员AI](https://t.me/jdkuaidi)
 - [京东快递员AI交流群](https://t.me/jdkdiyuan)
 - [凯撒内核官方频道](https://t.me/zpgnb)
 - [黑洞资源笔记](https://t.me/piracy6)
-- [国漫 3D漫画 AI图 写真](https://t.me/guoman3)
 
 ## 编程与开发
 
@@ -121,11 +121,11 @@
 - [资源分享 - 软件|网站|工具](https://t.me/lcgfx)
 - [InfiCheesy无限芝士「资源发布群」](https://t.me/inficheesy)
 - [水原千鹤图鉴通知频道](https://t.me/lizardmh)
+- [Kclub](https://t.me/kclub)
 - [曹老板白嫖分享社](https://t.me/clbfxs)
 - [黑洞资源笔记](https://t.me/piracy6)
 - [SCloudWeb全球服务器](https://t.me/scloudweb_cc)
 - [CMLiussss 技术干货分享](https://t.me/cmliussss_channel)
-- [王者Angel官方频道(天使)](https://t.me/angel_kernel)
 
 ## 加密货币
 
@@ -138,9 +138,9 @@
 - [im钱包 imtoken钱包官方中文频道](https://t.me/imtoken_cic)
 - [imtoken官方频道 请认准本频道为唯一官方中文社区！](https://t.me/imtoken_cici)
 - [博达-柬埔寨资讯实时资讯](https://t.me/ku2145)
-- [赏金猎人全球银行研究中心](https://t.me/sl885577)
 - [欧易OKB赚币官方社区🇨🇳](https://t.me/okxweb3cn)
 - [中国密码鲸公司 🇨🇳🐳🚀🌖](https://t.me/chinapumpwxc)
+- [赏金猎人全球银行研究中心](https://t.me/sl885577)
 - [Telo News 简体中文 - 加密货币｜DeFi ｜Web3](https://t.me/telonews_cn)
 - [永利国际频道s](https://t.me/yonglisl)
 - [LoopDNS资讯播报](https://t.me/dnspodt)
@@ -152,7 +152,6 @@
 
 - [黑科技软件资源分享](https://t.me/heikeji1)
 - [葫芦娃公益大家庭](https://t.me/hlwnhnb)
-- [起源官方](https://t.me/nc6660006)
 - [ASMR\_ONE 频道](https://t.me/asmr_one_chan)
 - [TG小树屋｜资源分享&amp;公益代理](https://t.me/xiaoshuwu)
 - [软件资源分享](https://t.me/tkdashen)
@@ -168,6 +167,7 @@
 - [黄豆短剧｜官方群](https://t.me/hddj2026)
 - [高速机场:哆啦A梦VPN 官方频道 翻墙梯子 IEPL专线机场 特殊网络跨境电商](https://t.me/vpnong)
 - [巨魔商店 Chat](https://t.me/trollstorepro)
+- [通知通知通知！！！](https://t.me/tghxkm)
 
 ## 学术与教育
 
@@ -192,7 +192,7 @@
 
 ## 新闻资讯
 
-- [东南亚大事件 @svip](https://t.me/bx555)
+- [东南亚大事件 @svip](https://t.me/okdbbot)
 - [柬埔寨｜华人头条](https://t.me/apt6869)
 - [华人大事件@bg2222](https://t.me/bg3693)
 - [海外大事件｜全球热点·新闻·爆料](https://t.me/ton689)
